@@ -45,10 +45,6 @@ Measure the execution time of matrix multiplication using the cuBLAS library wit
 Experiment with varying block sizes (e.g., 16, 32, 64 threads per block) and analyze their effect on execution time.
 Compare the performance of the GPU-based matrix multiplication using cuBLAS with a standard CPU-based matrix multiplication implementation.
 # PROGRAM:
-TYPE YOUR CODE HERE
-
-# OUTPUT:
-
 %%writefile matrix_multiplication.cu
 #include <stdio.h>
 #include <stdlib.h>
